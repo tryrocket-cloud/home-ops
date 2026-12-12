@@ -17,7 +17,7 @@ spec:
           restartPolicy: Never
           containers:
             - name: test-restic-backup
-              image: ghcr.io/tryrocket-cloud/home-ops:toolkit
+              image: ghcr.io/tryrocket-cloud/home-ops:toolkit@sha256:39da3a0e0a0d10a833acad9ebd2f529831d3fdd19272d529499b7db87ce998d2
               imagePullPolicy: Always
               env:
                 - name: RESTIC_CACHE_DIR
