@@ -17,7 +17,7 @@ spec:
           restartPolicy: Never
           containers:
             - name: backup-vault-export
-              image: ghcr.io/tryrocket-cloud/home-ops:toolkit
+              image: ghcr.io/tryrocket-cloud/home-ops:toolkit@sha256:4dec3f44248a84460692ad22e5171a02ed6183f6ff4b9b24269aa0dffe71c109
               imagePullPolicy: Always
               env:
                 - name: RESTIC_CACHE_DIR
