@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: subscription-manager
-          image: dh1011/subscription-manager:latest
+          image: dh1011/subscription-manager:latest@sha256:5262420eb639adf41724b2cf86a031b1d2f2cb33f9079b1bc21c5292d81593af
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000
